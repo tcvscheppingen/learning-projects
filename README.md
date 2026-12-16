@@ -5,6 +5,7 @@ To accomplish this, I will work on a few small projects.
 
 ## Projects
 - Kilo, a simple text editor written in about a thousand lines of C code.
+- crunlog, a C version of my CLI running tracker.
 
 I will update the list of projects when I add new projects.
 
